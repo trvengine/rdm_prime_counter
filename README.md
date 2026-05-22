@@ -48,7 +48,7 @@ All benchmarks run on Apple Silicon (release build). No warmup.
 Requires [Rust](https://rustup.rs/) (stable, 1.70+).
 
 ```bash
-git clone https://github.com/trvlabs/rdm_prime_counter
+git clone https://github.com/trvengine/rdm_prime_counter
 cd rdm_prime_counter
 cargo build --release
 ```
