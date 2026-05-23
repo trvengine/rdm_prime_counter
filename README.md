@@ -5,6 +5,7 @@
 
 [![License](https://img.shields.io/badge/license-Sovereign%20Safe%20Zone-blue)](./LICENSE.md)
 [![Language](https://img.shields.io/badge/language-Rust-orange)](https://www.rust-lang.org/)
+
 [![DOI: LEI](https://zenodo.org/badge/DOI/10.5281/zenodo.19863559.svg)](https://doi.org/10.5281/zenodo.19863559)
 [![DOI: RH](https://zenodo.org/badge/DOI/10.5281/zenodo.19772641.svg)](https://doi.org/10.5281/zenodo.19772641)
 
@@ -25,7 +26,10 @@ Every time the engine runs, it verifies that your exact physical count falls wit
 
 This README documents the software engineering, benchmarks, and usage of the engine. 
 
-**For the formal Riemann Hypothesis proofs, Adélic Self-Adjointness theorems, Lattice Exclusion Identity (LEI) mechanics, and the exact geometric equations governing these bounds, please refer to the official manuscripts published on Zenodo (RH/RDI: [![DOI: RH](https://zenodo.org/badge/DOI/10.5281/zenodo.19772641.svg)](https://doi.org/10.5281/zenodo.19772641), LEI: [![DOI: LEI](https://zenodo.org/badge/DOI/10.5281/zenodo.19863559.svg)](https://doi.org/10.5281/zenodo.19863559).**
+**For the formal Riemann Hypothesis proofs, Adélic Self-Adjointness theorems, Lattice Exclusion Identity (LEI) mechanics, and the exact geometric equations governing these bounds, please refer to the official manuscripts published on Zenodo** 
+
+***RH/RDI*: [![DOI: RH](https://zenodo.org/badge/DOI/10.5281/zenodo.19772641.svg)](https://doi.org/10.5281/zenodo.19772641)** 
+***LEI* : [![DOI: LEI](https://zenodo.org/badge/DOI/10.5281/zenodo.19863559.svg)](https://doi.org/10.5281/zenodo.19863559)**
 
 ---
 
